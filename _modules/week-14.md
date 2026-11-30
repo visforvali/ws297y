@@ -10,7 +10,8 @@ title: Week 14 - Reclaim School Pt. 1
 
 Dec 1
 : **Async Peer Workshops**{: .label .label-green-custom } Week-long peer workshops in #team
-  : **By 12pm**{: .label .label-red-custom} [Unabridged Affective Atlas Draft](https://visforvali.github.io/ws297y/prompts/#high-stakes-project-the-unabridged-affective-atlas){:target="_blank"} in #team for workshop
+  : [notes](/ws297y/notes/f26/creative_thinking_lecture_14){:target="_blank"}
+  : **By 12pm**{: .label .label-red-custom} [Unabridged Affective Atlas Draft](https://visforvali.github.io/ws297y/prompts/#high-stakes-project-the-unabridged-affective-atlas){:target="_blank"} in team for workshop
 
 Dec 3
-: **Async Peer Workshops**{: .label .label-green-custom } Week-long peer workshops in #team (all responses due by 11:59PM)
+: **Async Peer Workshops**{: .label .label-green-custom } Week-long peer workshops in #team (all responses due by Sat 11:59PM)
