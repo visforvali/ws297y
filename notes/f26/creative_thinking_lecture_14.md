@@ -26,6 +26,8 @@ Here are general instructions to make this a productive workshop:
 - Reread each draft more closely and comment on them like a reader responding to a text, not an editor trying to correct it. You can use track changes, make marginalia, underline/highlight what resonates or confuses you, etc.
 - Write a short end comment explaining where the writer is satisfying or not yet addressing the assignment guidelines, why/why not, and how they might do so in the next draft. Try to identify 3 revision tasks that might help them better address what the assignment is asking for. Post these summative comments in your team channel, tagging or replying to each writer.
 
+### Process Reflection
+
 Please also post a brief process reflection (~200-300 words) in which you explain your process of working on this draft by answering some or all of the following:
 
 - What were your thought processes in developing your previous atlas entries, especially regarding anchoring your ideas in the weekly readings?
